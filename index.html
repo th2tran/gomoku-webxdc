@@ -1164,6 +1164,19 @@
             margin: 4px 0;
             padding-left: 20px;
         }
+        .how-to-play-version,
+        .app-version-tag {
+            margin-top: 14px;
+            text-align: right;
+            font-size: 10px;
+            line-height: 1;
+            color: #6f8396;
+            opacity: 0.7;
+            user-select: text;
+        }
+        .app-version-tag {
+            margin-top: -10px;
+        }
         .game-option {
             display: flex;
             align-items: center;
@@ -1558,6 +1571,7 @@
                     </div>
                 </div>
             </div>
+            <div class="app-version-tag" id="app-version-tag"></div>
         </div>
     </div>
 
@@ -1625,6 +1639,7 @@
                     <li>You can <strong>Resign</strong> at any time to concede your current game.</li>
                     <li>Use <strong>Reset Board / Sync</strong> to start a fresh game or resync with your opponent.</li>
                 </ul>
+                <div class="how-to-play-version" id="how-to-play-version"></div>
             </div>
         </div>
     </div>

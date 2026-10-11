@@ -485,6 +485,10 @@
         const howToPlayHelpBtn = document.getElementById('how-to-play-help-btn');
         const howToPlayPopup = document.getElementById('how-to-play-popup');
         const howToPlayCloseBtn = document.getElementById('how-to-play-close-btn');
+        const howToPlayVersionEl = document.getElementById('how-to-play-version');
+        if (howToPlayVersionEl) howToPlayVersionEl.textContent = `v${appVersion}`;
+        const appVersionTagEl = document.getElementById('app-version-tag');
+        if (appVersionTagEl) appVersionTagEl.textContent = `v${appVersion}`;
         const sgfExportPopup = document.getElementById('sgf-export-popup');
         const sgfExportTextarea = document.getElementById('sgf-export-textarea');
         const sgfExportStatus = document.getElementById('sgf-export-status');

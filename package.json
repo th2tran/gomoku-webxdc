@@ -1,6 +1,6 @@
 {
   "name": "gomoku-webxdc",
-  "version": "0.10.0+265",
+  "version": "1.0.0+266",
   "description": "Gomoku game packaged for WebXDC",
   "main": "index.html",
   "scripts": {
